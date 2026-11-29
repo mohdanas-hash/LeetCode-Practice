@@ -361,6 +361,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0133-clone-graph](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0133-clone-graph) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0329-longest-increasing-path-in-a-matrix) |
+| [0897-increasing-order-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0897-increasing-order-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3310-remove-methods-from-project](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
@@ -562,6 +563,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0700-search-in-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0897-increasing-order-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Binary Tree
 |  |
@@ -571,6 +573,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0700-search-in-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0897-increasing-order-search-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Quicksort
 |  |
@@ -608,6 +611,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0020-valid-parentheses](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0020-valid-parentheses) |
 | [0503-next-greater-element-ii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0739-daily-temperatures) |
+| [0897-increasing-order-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0897-increasing-order-search-tree) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1096-brace-expansion-ii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -692,6 +696,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0099-recover-binary-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0099-recover-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0700-search-in-a-binary-search-tree) |
+| [0897-increasing-order-search-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0897-increasing-order-search-tree) |
 ## Euclidean Algorithm
 |  |
 | ------- |

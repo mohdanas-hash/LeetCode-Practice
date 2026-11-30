@@ -180,6 +180,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0739-daily-temperatures](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0739-daily-temperatures) |
 | [0835-image-overlap](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0835-image-overlap) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0896-monotonic-array](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0896-monotonic-array) |
 | [0904-fruit-into-baskets](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0904-fruit-into-baskets) |
 | [0918-maximum-sum-circular-subarray](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0918-maximum-sum-circular-subarray) |
 | [0969-pancake-sorting](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0969-pancake-sorting) |

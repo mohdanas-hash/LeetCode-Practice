@@ -172,6 +172,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0287-find-the-duplicate-number](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0399-evaluate-division](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0399-evaluate-division) |
+| [0477-total-hamming-distance](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0477-total-hamming-distance) |
 | [0498-diagonal-traverse](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0498-diagonal-traverse) |
 | [0503-next-greater-element-ii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0503-next-greater-element-ii) |
 | [0525-contiguous-array](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0525-contiguous-array) |
@@ -238,6 +239,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0189-rotate-array](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0202-happy-number) |
 | [0326-power-of-three](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0326-power-of-three) |
+| [0477-total-hamming-distance](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0477-total-hamming-distance) |
 | [0836-rectangle-overlap](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0836-rectangle-overlap) |
 | [1037-valid-boomerang](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1037-valid-boomerang) |
 | [1140-stone-game-ii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1140-stone-game-ii) |
@@ -397,6 +399,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0287-find-the-duplicate-number) |
+| [0477-total-hamming-distance](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0477-total-hamming-distance) |
 | [0980-unique-paths-iii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0980-unique-paths-iii) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/3568-minimum-moves-to-clean-the-classroom) |

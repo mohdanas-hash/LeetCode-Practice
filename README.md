@@ -107,6 +107,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0424-longest-repeating-character-replacement](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0424-longest-repeating-character-replacement) |
 | [0709-to-lower-case](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0709-to-lower-case) |
 | [0940-distinct-subsequences-ii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0940-distinct-subsequences-ii) |
+| [1032-stream-of-characters](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1032-stream-of-characters) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1096-brace-expansion-ii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1096-brace-expansion-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
@@ -192,6 +193,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 | [0980-unique-paths-iii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0980-unique-paths-iii) |
 | [0986-interval-list-intersections](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0986-interval-list-intersections) |
 | [1004-max-consecutive-ones-iii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1004-max-consecutive-ones-iii) |
+| [1032-stream-of-characters](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1032-stream-of-characters) |
 | [1037-valid-boomerang](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1037-valid-boomerang) |
 | [1140-stone-game-ii](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1140-stone-game-ii) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
@@ -667,6 +669,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0014-longest-common-prefix) |
+| [1032-stream-of-characters](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1032-stream-of-characters) |
 ## String Matching
 |  |
 | ------- |
@@ -719,6 +722,7 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 |  |
 | ------- |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0297-serialize-and-deserialize-binary-tree) |
+| [1032-stream-of-characters](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1032-stream-of-characters) |
 ## Shortest Path
 |  |
 | ------- |
@@ -731,4 +735,12 @@ If you are using the **LeetHub v2** extension, it can automatically update and m
 |  |
 | ------- |
 | [0399-evaluate-division](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/0399-evaluate-division) |
+## Data Stream
+|  |
+| ------- |
+| [1032-stream-of-characters](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1032-stream-of-characters) |
+## Aho–Corasick Algorithm
+|  |
+| ------- |
+| [1032-stream-of-characters](https://github.com/mohdanas-hash/LeetCode-Practice/tree/master/1032-stream-of-characters) |
 <!---LeetCode Topics End-->
